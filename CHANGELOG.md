@@ -5,7 +5,7 @@ All notable changes to this project are documented here. The format follows
 [Semantic Versioning](https://semver.org/). Why the design changed is recorded in
 [design/changes/](design/changes/).
 
-## [0.1.0] - unreleased
+## [Unreleased]
 
 ### Added (from the demo apps, change records 0003-0009)
 - Run labels ([0009](design/changes/0009-run-labels.md)): `wf.run(label=, description=)`,
