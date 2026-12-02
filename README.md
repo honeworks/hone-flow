@@ -30,13 +30,6 @@ server, scheduler or database: a library and a command line.
 pip install hone-flow          # or: uv add hone-flow
 ```
 
-Until the first release is on PyPI, install from GitHub:
-
-```bash
-pip install "git+https://github.com/honeworks/hone-flow"
-pip install "hone-flow[cli,s3] @ git+https://github.com/honeworks/hone-flow"   # with extras
-```
-
 The core needs only pydantic. Optional extras:
 
 | Extra | Adds | Pulls in |

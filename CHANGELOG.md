@@ -7,6 +7,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-02
+
 ### Added (from the demo apps, change records 0003-0009)
 - Run labels ([0009](design/changes/0009-run-labels.md)): `wf.run(label=, description=)`,
   `run.fork(label=, description=)`, `run.set_label(...)`, `ctx.set_run_label(...)`; optional manifest
@@ -151,3 +153,6 @@ git history keeps its code.
 ### Fixed (first build)
 - Skipped gates (rerun, `from_` / `only`) no longer bypass reviews; edits survive a gate rerunning;
   strict mode keeps unchanged cache entries; `plan` shows `blocked_by_gate` behind a gate that will run.
+
+[Unreleased]: https://github.com/honeworks/hone-flow/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/honeworks/hone-flow/releases/tag/v0.1.0
